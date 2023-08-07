@@ -1,4 +1,4 @@
-## Week 0 ASSIGNMENTS
+## Week 1 ASSIGNMENTS
 
 For next week, bring in 3 sounds from a game project that you’ve worked on.
 
