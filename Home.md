@@ -1,6 +1,6 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
-## Week 0 ASSIGNMENTS
+## Week 1 ASSIGNMENTS
 
 For next week, bring in 3 sounds from a game project that you’ve worked on.
 
