@@ -2,7 +2,10 @@ Welcome to the UG212.AudioForGames.Fall23 wiki!
 
 ## Week 1 ASSIGNMENTS
 
-For next week, bring in 3 sounds from a game project that you’ve worked on.
+For next week, bring in 3 sounds from a game project that you’ve worked on. 
+Apply two definitions from the Audio Terms Slides (if possible) to each sound. (For example, each sound should be described as Airy and attacky).   
+
+[Audio Terms Slides](https://docs.google.com/presentation/d/1JHX_D1XvY58H6vXtXL9FyNEfVHW8qC42YWVgX5UhUY8/edit?usp=sharing)
 
 **Active Listening Response** - Due later this semester.
 
