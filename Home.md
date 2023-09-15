@@ -1,5 +1,30 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
+## WEEK 2 ASSIGNMENTS
+
+**DUE THE FOLLOWING WEEK**
+
+#### Creating Make a "Sound Story" using Adobe Audition/Reaper/A DAW of your choice, and upload it [HERE](https://drive.google.com/drive/folders/1yMzdy4StyCtW-me_-dmnFXCWyWmemZW4?usp=sharing).
+Do not create sounds, only record/find samples. 
+Must be at least 1 minute and 30 seconds long.
+
+You can use [this page](https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/🔊🔊-Audio-Plugin-and-SFX-Resources-🔊🔊) as a resource
+
+Consider starting with a scenario (LARP Battle in the Forest, or a High Speed Bicycle Chase), or you can just grab a bunch of different sounds and make an audio collage! Experiment with changes in Envelopes, Pitch, Panning, and Volume to tell your story.
+We'll be listening and interpreting everyone's story in class
+
+#### Software
+If you haven't already, install Reaper/VLC
+
+#### Listening 
+
+[The Art Ensemble of Chicago - Illistrum](https://www.youtube.com/watch?v=xxjf54tsWEc)
+
+- How many different instruments can you count in this piece? Where do they use more tonal sounds? More noisey ones?
+- How do you think the instruments and sound effects relate to the story? Is it complementing the story? Setting the scene? Following the emotional arc?
+- Are there moments where you think the instruments feel completely in sync with the storyteller? or completely detached?
+
+
 ## Week 1 ASSIGNMENTS
 
 For next week, bring in 3 sounds from a game project that you’ve worked on. 
