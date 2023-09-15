@@ -8,7 +8,7 @@ Welcome to the UG212.AudioForGames.Fall23 wiki!
 Do not create sounds, only record/find samples. 
 Must be at least 1 minute and 30 seconds long.
 
-You can use [this page](https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/🔊🔊-Audio-Plugin-and-SFX-Resources-🔊🔊) as a resource
+You can use [this page](https://drive.google.com/drive/folders/0B5Hp6XEIB3GidGdleXRBbDFWamc?resourcekey=0-CgoGAbWmlXOXL6p74OyFGg) as a resource.
 
 Consider starting with a scenario (LARP Battle in the Forest, or a High Speed Bicycle Chase), or you can just grab a bunch of different sounds and make an audio collage! Experiment with changes in Envelopes, Pitch, Panning, and Volume to tell your story.
 We'll be listening and interpreting everyone's story in class
