@@ -2,6 +2,8 @@ Welcome to the UG212.AudioForGames.Fall23 wiki!
 
 ## WEEK 3 ASSIGNMENTS
 
+You can work in pairs (and it's recommended for this assignment!)
+
 Take one of the spell sounds or supermoves from [THIS FOLDER](https://drive.google.com/drive/folders/19Wsq2BeOcCcdH3P0kaF7pqTSl39vzEK4?usp=share_link) and create the audio from scratch. At least one layer of the sound should be synthesized - you can use whatever synthesizer you wish (See the [Wiki](https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/🔊🔊-Audio-Plugin-and-SFX-Resources-🔊🔊) for some free resources).
 
 You will need to make sure you have the ability to view video in Reaper - for that, you need to [DOWNLOAD VLC](https://www.videolan.org/). If you're having trouble, try following along with the first 5 minutes of [this video](https://www.youtube.com/watch?v=gVbMbqGSB7E&t=1s) or check in with me. 
@@ -18,7 +20,7 @@ Some other suggestions:
 - Use layers! Start by making more layers than you need, using both samples and synthesizers, then slowly take things out. [There's a great video about layering by sound designer Marshall McGee](https://www.youtube.com/watch?v=0biAgn2ct0A)
 - Try a spell from a game you're unfamiliar with. Some of these you might have heard 100 times or more if you played the game. Try to approach this as if you were the sound designer, and were just given the animation.
 
-When finished, render a video and [UPLOAD IT HERE](https://drive.google.com/drive/folders/1vwGZ20IKPoaCG1ZzMMLVG5FHULPZqppq?usp=sharing).  Format doesn't really matter, but please be sure it has audio at 44.1 or 48kHz. You can render from Reaper if you get VLC (you might need the latest FFMPEG). Otherwise, something like Adobe Rush works well.
+When finished, render a video and [UPLOAD IT HERE](https://drive.google.com/drive/folders/1Qf5e9V6gTF78CXcOCGGPlee_UVPih3cf?usp=sharing).  Format doesn't really matter, but please be sure it has audio at 44.1 or 48kHz. You can render from Reaper if you get VLC (you might need the latest FFMPEG). Otherwise, something like Adobe Rush works well.
 
 
 ## WEEK 2 ASSIGNMENTS
