@@ -2,7 +2,7 @@ Welcome to the UG212.AudioForGames.Fall23 wiki!
 
 ## WEEK 3 ASSIGNMENTS
 
-Take one of the spell sounds or supermoves from [THIS FOLDER](https://drive.google.com/drive/folders/1W4l-TIUUXSLRCQbpDpSHbq8IW9mHJmbf?usp=sharing) and create the audio from scratch. At least one layer of the sound should be synthesized - you can use whatever synthesizer you wish (See the [Wiki](https://github.com/8ude/UG212_AudioForGames_Fall21/wiki/%F0%9F%94%8A-Audio-Plugin-and-SFX-Resources) for some free resources).
+Take one of the spell sounds or supermoves from [THIS FOLDER](https://drive.google.com/drive/folders/19Wsq2BeOcCcdH3P0kaF7pqTSl39vzEK4?usp=share_link) and create the audio from scratch. At least one layer of the sound should be synthesized - you can use whatever synthesizer you wish (See the [Wiki](https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/🔊🔊-Audio-Plugin-and-SFX-Resources-🔊🔊) for some free resources).
 
 You will need to make sure you have the ability to view video in Reaper - for that, you need to [DOWNLOAD VLC](https://www.videolan.org/). If you're having trouble, try following along with the first 5 minutes of [this video](https://www.youtube.com/watch?v=gVbMbqGSB7E&t=1s) or check in with me. 
 
