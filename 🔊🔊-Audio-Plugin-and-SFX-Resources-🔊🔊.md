@@ -4,7 +4,7 @@
 
 [Learning Synths](https://learningsynths.ableton.com)
 
-## SFX:
+## SFX
 
 [The Audio For Digital Games Resources](https://drive.google.com/drive/folders/0B5Hp6XEIB3GidGdleXRBbDFWamc?resourcekey=0-CgoGAbWmlXOXL6p74OyFGg&usp=sharing)
 
