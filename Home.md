@@ -22,6 +22,7 @@ Some other suggestions:
 
 When finished, render a video and [UPLOAD IT HERE](https://drive.google.com/drive/folders/1Qf5e9V6gTF78CXcOCGGPlee_UVPih3cf?usp=sharing).  Format doesn't really matter, but please be sure it has audio at 44.1 or 48kHz. You can render from Reaper if you get VLC (you might need the latest FFMPEG). Otherwise, something like Adobe Rush works well.
 
+[Week 3 Slides](https://docs.google.com/presentation/d/18uPhhMB1UZS_nOZBfD9grOWfXMs45jds/edit?usp=drive_link&ouid=113587875178072586085&rtpof=true&sd=true)
 
 ## WEEK 2 ASSIGNMENTS
 
