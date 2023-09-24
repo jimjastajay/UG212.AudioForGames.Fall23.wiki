@@ -24,7 +24,8 @@ When finished, render a video and [UPLOAD IT HERE](https://drive.google.com/driv
 
 
 [Week 3 Slides](https://docs.google.com/presentation/d/18uPhhMB1UZS_nOZBfD9grOWfXMs45jds/edit?usp=drive_link&ouid=113587875178072586085&rtpof=true&sd=true)
----
+------------------------
+------------------------
 
 ## WEEK 2 ASSIGNMENTS
 
