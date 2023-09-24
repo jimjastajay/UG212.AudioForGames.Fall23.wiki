@@ -1,8 +1,10 @@
-Sources for free (or affordable) sound effects and VSTs plugins:
+## Information
 
 [Reaper Tutorials](https://www.reaper.fm/videos.php)
 
-SFX:
+[Learning Synths](https://learningsynths.ableton.com)
+
+## SFX:
 
 [The Audio For Digital Games Resources](https://drive.google.com/drive/folders/0B5Hp6XEIB3GidGdleXRBbDFWamc?resourcekey=0-CgoGAbWmlXOXL6p74OyFGg&usp=sharing)
 
