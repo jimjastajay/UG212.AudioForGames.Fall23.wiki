@@ -111,4 +111,6 @@ In addition to critically listening to the game, try to find some information ab
 
 **You will be presenting a brief (~7 minute) presentation during a lab time.**
 
+Submit your presentation slides [HERE](https://drive.google.com/drive/folders/1GWUSG3BeYamnJQ_x3dpos6-U4fBJTNms?usp=share_link)
+
 [Here's a detailed writeup to get you started, with some additional resources](https://docs.google.com/document/d/1fVIa2ibctRRXlSCsdm0xg26PY0iHWRzTZnFOJ1kS5xM/edit?usp=sharing)
