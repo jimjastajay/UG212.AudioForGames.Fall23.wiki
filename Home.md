@@ -1,5 +1,22 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
+## WEEK 6 ASSIGNMENT - Longer video audio creation
+
+**Audio-Visual Synchrony**
+This week you'll be working with some longer and more complex clips of gameplay footage (20-30 seconds), and now you can use any technique at your disposal to re-create the sound.
+
+**[Here is the folder to pick clips from](https://drive.google.com/drive/folders/1_oBLxpo2veoXSfeq1klO2EKQov-mSitI?usp=share_link)**
+
+Some tips:
+
+* The scenes may feel a bit overwhelming, so do some planning to break the scene down into actions (moments on the timeline) and layers (ambience, player actions, non-player actions, UI, etc).
+* You may run into issues with mixing, as there is a lot happening on the screen and it can't all be at the same volume.  Make use of compression, side chaining, EQ, and panning to give enough "space" for the most important parts of the action.
+* You're now responsible for everything in the scene! That does NOT mean that every little particle needs to have a sound, but it DOES mean that you should be intentional about what is making noise and what is not. Great sound design is all about the details.
+
+As before, render out a video and **[Upload your scene redesigns here](https://drive.google.com/drive/folders/1houJqsxW2sTLuDZQcP3xhFZqnD5b2Q3h?usp=sharing)**
+
+
+
 ## WEEK 5 ASSIGNMENT - Supermove II
 
 Take a new clip of an action/spell/gameplay effect from [THIS FOLDER](https://drive.google.com/drive/folders/19Wsq2BeOcCcdH3P0kaF7pqTSl39vzEK4?usp=drive_link). Use a different clip from last week.
