@@ -1,5 +1,17 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
+## Week 8 Assignment - 2D Sound Reskin II
+
+Your creative director applauds your efforts, but wants to go in a different direction for the audio design.  
+
+You've been assigned a unique audio limitation for this assignment. Those can be found [HERE](https://drive.google.com/file/d/139LwkgutjTV2MdC-uH-fLbA8EO0y5XnL/view?usp=sharing)
+
+Unless otherwise specified, you can do whatever you want with your samples or recordings, but you cannot use audio from anywhere else!
+
+Document what you did to sounds so you can explain it in class.
+
+When you're done, please [UPLOAD YOUR BUILDS HERE](https://drive.google.com/drive/folders/15XO30_uwJijoRFgIBQc7ac3BvYMVEEjX?usp=share_link)
+
 ## Week 7 Assignment - 2D Sound Reskin (Due in 2 weeks!)
 
 Part A: You will be given a feature-complete 2D game that’s completely silent.  It’s up to you to provide audio for each of the actions in the game, as well as environmental ambience (you may also create music for the game, but this is not required).  You may alter the code as you wish if it helps you achieve your vision for the game audio, but no scripting is required for this assignment.
