@@ -1,5 +1,14 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
+## Week 9 Assignment - Music Loops
+
+Create a musical loops around **20-30 seconds** to accompany the box art of your choosing from [This Folder](https://drive.google.com/drive/folders/1ng7Rb9VOYWH-BN9hk7Gf8BE5kBduLog2?usp=sharing). Think about contrasting gameplay segments (grass zone vs underwater zone, or stealth vs combat, or gameplay vs menu screen).
+
+Submit your loop [HERE](https://drive.google.com/drive/folders/1Y8vrhmdwQP5dKRdfaY_9Ca7J48TRhfQw?usp=sharing). 
+
+**IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION.**
+
+
 ## Week 8 Assignment - 2D Sound Reskin II
 
 Your creative director applauds your efforts, but wants to go in a different direction for the audio design.  
