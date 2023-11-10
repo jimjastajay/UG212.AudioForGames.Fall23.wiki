@@ -1,4 +1,4 @@
-https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/_newWelcome to the UG212.AudioForGames.Fall23 wiki!
+Welcome to the UG212.AudioForGames.Fall23 wiki!
 
 ## Week 9 Assignment - Music Loops
 
