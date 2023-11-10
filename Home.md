@@ -1,4 +1,4 @@
-Welcome to the UG212.AudioForGames.Fall23 wiki!
+https://github.com/jimjastajay/UG212.AudioForGames.Fall23/wiki/_newWelcome to the UG212.AudioForGames.Fall23 wiki!
 
 ## Week 9 Assignment - Music Loops
 
@@ -7,6 +7,8 @@ Create a musical loops around **20-30 seconds** to accompany the box art of your
 Submit your loop [HERE](https://drive.google.com/drive/folders/1Y8vrhmdwQP5dKRdfaY_9Ca7J48TRhfQw?usp=sharing). 
 
 **IMPORTANT: DO NOT INDICATE WHAT GAME YOU MADE THE LOOP FOR IN THE SUBMISSION.**
+
+Also, download this [Unity Game from the Asset Store](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-learn-3d-beginner-complete-project-urp-143846).
 
 
 ## Week 8 Assignment - 2D Sound Reskin II
