@@ -1,5 +1,16 @@
 Welcome to the UG212.AudioForGames.Fall23 wiki!
 
+## Week 10 Assignment - 3D Sound Reskin I
+
+Using FMOD, replace the sound effects in the [Unity 3D Beginner Project](https://assetstore.unity.com/packages/essentials/tutorial-projects/unity-learn-3d-beginner-complete-project-urp-143846) with your own audio. Some guidelines
+
+Create two sound effects for the following:
+- Ghost sound
+- Candle flickering
+- Light buzzing
+
+Other sounds only need one. Manually set the ghost and the lights to use the sounds that you created. You'll need to write a bit of code for this assignment, and you can [watch this video](https://drive.google.com/file/d/19lm2t-Hz8McMx-YiXqIann0Xv4lyYDzd/view) on integrating FMOD to get you started. Don't upload a build, but I'll be going around checking that the baselines are met (the replacement sounds and the two sounds for the listed items).
+
 ## Week 9 Assignment - Music Loops
 
 Create a musical loops around **20-30 seconds** to accompany the box art of your choosing from [This Folder](https://drive.google.com/drive/folders/1ng7Rb9VOYWH-BN9hk7Gf8BE5kBduLog2?usp=sharing). Think about contrasting gameplay segments (grass zone vs underwater zone, or stealth vs combat, or gameplay vs menu screen).
